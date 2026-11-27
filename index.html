@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎂 Happy Birthday Adek! 🎉</title>
+  <meta name="description" content="Selamat Ulang Tahun Adek! Semoga hari ini penuh kebahagiaan dan senyuman!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;600;700;800;900&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating Bubbles Background -->
+  <div class="bubbles-bg" id="bubblesContainer"></div>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confettiCanvas"></canvas>
+
+  <!-- Music Player -->
+  <div class="music-player" id="musicPlayer">
+    <button class="music-btn" id="musicToggle" title="Toggle Music">
+      <span class="music-icon">🎵</span>
+      <span class="music-label">Musik</span>
+    </button>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="emoji-row top-emojis">
+        <span class="float-emoji">🎈</span>
+        <span class="float-emoji">🎉</span>
+        <span class="float-emoji">✨</span>
+        <span class="float-emoji">🎊</span>
+        <span class="float-emoji">🎈</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="title-line-1">Happy</span>
+        <span class="title-line-2">Birthday!</span>
+      </h1>
+      <div class="hero-name-wrapper">
+        <span class="hero-name">🎀 Adek 🎀</span>
+      </div>
+      <p class="hero-subtitle">KIW KIWW 18 TAUNN 💖</p>
+      <div class="scroll-hint" id="scrollHint">
+        <span>Scroll ke bawah</span>
+        <div class="scroll-arrow">↓</div>
+      </div>
+    </div>
+    <div class="hero-stars" id="heroStars"></div>
+  </section>
+
+  <!-- CAKE SECTION -->
+  <section class="cake-section" id="cakeSection">
+    <div class="section-container">
+      <h2 class="section-title">🎂 Tiup Lilinnya Yuk!</h2>
+      <p class="section-subtitle">Klik lilin untuk meniupnya~ ✨</p>
+      <div class="cake-wrapper">
+        <div class="cake" id="cake">
+          <!-- Candles -->
+          <div class="candles-row" id="candlesRow">
+            <div class="candle-wrap" data-index="0">
+              <div class="candle-flame" id="flame0">🔥</div>
+              <div class="candle"></div>
+            </div>
+            <div class="candle-wrap" data-index="1">
+              <div class="candle-flame" id="flame1">🔥</div>
+              <div class="candle"></div>
+            </div>
+            <div class="candle-wrap" data-index="2">
+              <div class="candle-flame" id="flame2">🔥</div>
+              <div class="candle"></div>
+            </div>
+            <div class="candle-wrap" data-index="3">
+              <div class="candle-flame" id="flame3">🔥</div>
+              <div class="candle"></div>
+            </div>
+            <div class="candle-wrap" data-index="4">
+              <div class="candle-flame" id="flame4">🔥</div>
+              <div class="candle"></div>
+            </div>
+          </div>
+          <!-- Cake Layers -->
+          <div class="cake-top-layer">
+            <div class="cake-decoration">🌸🌟🌸</div>
+          </div>
+          <div class="cake-middle-layer">
+            <div class="cake-stripe"></div>
+            <div class="cake-stripe"></div>
+            <div class="cake-stripe"></div>
+          </div>
+          <div class="cake-bottom-layer">
+            <div class="cake-stripe"></div>
+            <div class="cake-stripe"></div>
+          </div>
+          <div class="cake-plate"></div>
+        </div>
+        <div class="cake-wish hidden" id="cakeWish">
+          <div class="wish-emoji">🌟✨🌟</div>
+          <p>Selamat Ulang Tahun!</p>
+          <p>Semoga semua keinginan adek semua terkabul~ 💫</p>
+        </div>
+      </div>
+      <div class="candle-counter">
+        <span id="candleStatus">5 lilin menyala 🔥</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MESSAGE SECTION -->
+  <section class="message-section" id="messageSection">
+    <div class="section-container">
+      <h2 class="section-title">💌 Surat Spesial</h2>
+      <div class="letter-wrapper">
+        <div class="letter-envelope" id="letterEnvelope">
+          <div class="envelope-flap"></div>
+          <div class="envelope-body">
+            <span class="envelope-emoji">💌</span>
+            <p>Klik untuk membuka suratnya!</p>
+          </div>
+        </div>
+        <div class="letter-content hidden" id="letterContent">
+          <div class="letter-paper">
+            <div class="letter-header">🌸 Untuk Adek 🌸</div>
+            <div class="letter-body">
+              <p>Haii Adek!</p>
+              <p>
+                Di hari yang spesial ini, kakak ingin mengucapkan selamat ulang tahun 🌸
+              </p>
+              <p>
+                Semoga di usia lo yang baru ini, lo selalu dikelilingi oleh kebahagiaan,
+                kesehatan, dan semua hal baik yang lo impikan. Jangan pernah berhenti
+                bermimpi ✨
+            
+              <p>
+                gue sayang sama lo. Selamat ulang tahun, Adek!💖🎂🎉
+              </p>
+              <div class="letter-signature">
+                with love, 💕<br/>
+                <strong>orang tua pitaloka</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section class="gallery-section" id="gallerySection">
+    <div class="section-container">
+
+      <!-- Gallery Grid -->
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Foto dimuat otomatis dari photos.js -->
+      </div>
+
+      <div class="gallery-empty" id="galleryEmpty">
+        <div class="empty-icon">📷</div>
+        <p>Foto segera hadir...</p>
+        <p class="empty-sub">Nantikan kenangan indah kita! 💖</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox hidden" id="lightbox">
+    <div class="lightbox-overlay" id="lightboxOverlay"></div>
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose">✕</button>
+      <button class="lightbox-nav prev" id="lightboxPrev">‹</button>
+      <div class="lightbox-media" id="lightboxMedia"></div>
+      <button class="lightbox-nav next" id="lightboxNext">›</button>
+    </div>
+  </div>
+
+  <!-- WISHES SECTION -->
+  <section class="wishes-section" id="wishesSection">
+    <div class="section-container">
+      <h2 class="section-title">🌟 Doa & Harapan</h2>
+      <div class="wishes-grid">
+        <div class="wish-card" style="--delay: 0s">
+          <div class="wish-icon">💖</div>
+          <h3>Kesehatan</h3>
+          <p>Semoga kamu selalu sehat dan kuat, bisa ngelakuin semua hal yang kamu suka!</p>
+        </div>
+        <div class="wish-card" style="--delay: 0.1s">
+          <div class="wish-icon">🌟</div>
+          <h3>Kebahagiaan</h3>
+          <p>Semoga setiap harimu dipenuhi tawa dan senyum yang tulus dari hati!</p>
+        </div>
+        <div class="wish-card" style="--delay: 0.2s">
+          <div class="wish-icon">🚀</div>
+          <h3>Mimpi & Cita-cita</h3>
+          <p>Semoga semua impianmu terwujud dan kamu terus berkembang jadi versi terbaik dirimu!</p>
+        </div>
+        <div class="wish-card" style="--delay: 0.3s">
+          <div class="wish-icon">🌈</div>
+          <h3>Rezeki</h3>
+          <p>Semoga rezekinya lancar, berkah, dan selalu cukup untuk semua kebutuhanmu!</p>
+        </div>
+        <div class="wish-card" style="--delay: 0.4s">
+          <div class="wish-icon">💕</div>
+          <h3>Cinta & Kasih</h3>
+          <p>Semoga kamu selalu dikelilingi orang-orang yang sayang dan peduli padamu!</p>
+        </div>
+        <div class="wish-card" style="--delay: 0.5s">
+          <div class="wish-icon">✨</div>
+          <h3>Masa Depan Cerah</h3>
+          <p>Semoga masa depanmu seterang bintang-bintang di langit malam!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-emojis">🎈🎉🎂🎊🎈</div>
+      <p class="footer-text">anjayy otw kuliah💖 semangatt</p>
+      <p class="footer-sub">Selamat Ulang Tahun! 🌟</p>
+      <div class="footer-emojis">✨🌸💕🌸✨</div>
+    </div>
+  </footer>
+
+  <script src="photos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
